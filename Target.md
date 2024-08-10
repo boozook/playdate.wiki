@@ -1,8 +1,11 @@
 # Hardware
 
 Cortex M7 _(M7F?)_, 16MB of RAM
-Rev. A: [STM32F746][] ([Datasheet][STM32F746-ds]) 180 MHz (up to 216 MHz)
-Rev. B: [STM32H7B0][] ([Datasheet][STM32H7B0-ds]) ??? MHz (up to 280 MHz)
+
+| rev 	| links                                     	| MHz                     	| FPU 	|
+|-----	|-------------------------------------------	|-------------------------	|-----	|
+| A   	| [STM32F746][] ([Datasheet][STM32F746-ds]) 	| 180 MHz (up to 216 MHz) 	| SP  	|
+| B   	| [STM32H7B0][] ([Datasheet][STM32H7B0-ds]) 	| ??? MHz (up to 280 MHz) 	| DP  	|
 
 
 Links:
