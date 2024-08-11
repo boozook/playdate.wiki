@@ -1,22 +1,17 @@
-# Hardware
+## Hardware
 
 Cortex M7 _(M7F?)_, 16MB of RAM
 
-| rev 	| links                                     	| MHz                     	| FPU 	|
-|-----	|-------------------------------------------	|-------------------------	|-----	|
-| A   	| [STM32F746][] ([Datasheet][STM32F746-ds]) 	| 180 MHz (up to 216 MHz) 	| SP  	|
-| B   	| [STM32H7B0][] ([Datasheet][STM32H7B0-ds]) 	| ??? MHz (up to 280 MHz) 	| DP  	|
+| rev 	| links                                     	| MHz                     	| FPU precision 	|
+|-----	|-------------------------------------------	|-------------------------	|---------------	|
+| A   	| [STM32F746][] ([Datasheet][STM32F746-ds]) 	| 180 MHz (up to 216 MHz) 	| SP            	|
+| B   	| [STM32H7B0][] ([Datasheet][STM32H7B0-ds]) 	| ??? MHz (up to 280 MHz) 	| DP            	|
 
 
 Links:
 - [Playdate Wiki :: Hardware][playdate-wiki]
 - [rustc target][thumbv7em-none-eabi]
 - [Rev Checker][revchecker]
-
-
-## Target
-
-triple: `thumbv7em-none-eabihf`
 
 
 ## FPU
@@ -26,9 +21,18 @@ triple: `thumbv7em-none-eabihf`
 
 So, target feature is VFPv5 _([VFP explanation][arm-vfp])_, but downgrade to ≈VFPv2 needed to run on RevA disabling `f64`.
 
-Do disable FPU usage entirelly just enable `soft-float` target-feature.
+To disable FPU usage entirelly just enable `soft-float` target-feature.
 
 
+## Rustc Target
+
+triple: `thumbv7em-none-eabihf`
+
+features: <!-- TODO -->
+- short enums
+- hard float (opt)
+
+entry point: `eventHandlerShim` : `extern "C" fn (api: *const PlaydateAPI, e: PDSystemEvent, kc: u32) -> c_int`
 
 
 
