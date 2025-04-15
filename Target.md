@@ -19,7 +19,7 @@ Links:
 * RevA has single precision FPU
 * RevB has double-precision FPU
 
-So, target feature is VFPv5 _([VFP explanation][arm-vfp])_, but downgrade to ≈VFPv2 needed to run on RevA disabling `f64`.
+So, target feature is VFPv5 _([issue][VFP5-rustc-issue], [VFP explanation][arm-vfp])_, but downgrade to ≈VFPv2 needed to run on RevA disabling `f64`.
 
 To disable FPU usage entirelly just enable `soft-float` target-feature.
 
@@ -45,3 +45,4 @@ entry point: `eventHandlerShim` : `extern "C" fn (api: *const PlaydateAPI, e: PD
 [STM32H7B0]: https://www.st.com/en/microcontrollers-microprocessors/stm32h7b0-value-line.html
 [STM32H7B0-ds]: https://www.st.com/resource/en/datasheet/stm32h7b0ab.pdf
 [STM32F746-ds]: https://www.st.com/resource/en/datasheet/stm32f746ng.pdf
+[VFP5-rustc-issue]: https://github.com/rust-lang/rust/issues/127449
