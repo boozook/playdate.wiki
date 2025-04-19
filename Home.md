@@ -21,8 +21,9 @@ All tests are run on a nightly toolchain [__that specified version__][mnrv].
 So, you'll need following for the most of the crates here:
 1. Rust __nightly__ toolchain (rustup is optional, but highly recommended)
 1. [Playdate SDK][sdk]
-	- for the [playdate-sys][] and tools, ensure that env var `PLAYDATE_SDK_PATH` points to the SDK root
-1. Follow the [official documentation][doc-prerequisites]
+	- for the [playdate-sys][] and tools, ensure that env var `PLAYDATE_SDK_PATH` points to the SDK root.
+	_This is optional, but good way to help the tools to find SDK, and also useful if you have more then one version of SDK._
+1. Follow the [official documentation][sdk-prerequisites]
 	- Ensure that `arm-none-eabi-gcc` or `gcc-arm-none-eabi` in your `PATH`
 1. Follow the instructions for [playdate-sys][]
 1. Follow the instructions for [cargo-playdate][]
@@ -32,4 +33,4 @@ So, you'll need following for the most of the crates here:
 [playdate-sys]: https://crates.io/crates/playdate-sys
 [cargo-playdate]: https://crates.io/crates/cargo-playdate
 [sdk]: https://play.date/dev/#cardSDK
-[doc-prerequisites]: https://sdk.play.date/Inside%20Playdate%20with%20C.html#_prerequisites
+[sdk-prerequisites]: https://sdk.play.date/Inside%20Playdate%20with%20C.html#_prerequisites
